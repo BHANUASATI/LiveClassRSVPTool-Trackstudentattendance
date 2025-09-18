@@ -1,0 +1,15 @@
+[package]
+name = "LiveClassRSVPTool–Trackstudentattendance"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="7bd4219663ffba914320f548c1e911caf8e15dee3453e773134c2b1ae6bf42df"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
